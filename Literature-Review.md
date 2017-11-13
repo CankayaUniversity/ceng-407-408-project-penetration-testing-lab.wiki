@@ -1,6 +1,8 @@
-1. Penetration Testing 
+1. Penetration Testing
+
 A penetration test is an authorized controlled attack on a computer system that aims to find security weaknesses, and ways to access data. An effective penetration test almost always involves one or more skilled hackers, who will attempt to gain access to your systems starting only with what a regular, unauthorized attacker might have. The level of starting access given to the testers and the scope of the test may vary from simply attacking a web application, to getting access to the office building by disguising yourself as maintenance workers, to breaking in during to night.
 Now, in many parts of the world, transactions of governments and banks are being done via internet and all the data is transferred to online servers. In this situation, providing security personnel with real experience in dealing with intruders, uncovering aspects of security policy that are lacking, providing feedback on the most at risk routes into your system, training developers to make fewer mistakes are crucial and highlights the significance of cyber security [1].
+
 1.1 Penetration Testing Laboratories
 
 We have decided to create a platform where aspiring testers can practice their penetration testing skills. Some tools that provide similar online services already exist, such as vulnhub, pentestit, hackthebox and over the wire [2].
@@ -12,6 +14,7 @@ Developer assumes that user input would most likely be as intended and thus they
 The significance of Docker here is its power of enabling independence between applications and infrastructure. Furthermore, it has thirteen times faster deployment time, very high portability which enables your app to run on any machine which has Docker and it has built in security capabilities [10]. This part also creates the difference of our project between other existing penetration testing labs and virtual machines, thanks to Docker our pen-test environment and virtual machines on that cloud will have a higher respond rate, they will be easier to configure and it will be easier for people to access and use.
 
 References
+
 [1] E. Byres, J.Low, “Page The Myths and Facts behind Cyber Security Risks for Industrial Control Systems” , p. 1-3
 [2] https://www.hackthebox.eu/ , https://www.vulnhub.com/ , http://overthewire.org/wargames/ Available: 13.11.2017
 [3] https://www.owasp.org/index.php/SQL_Injection Available: 13.11.2017
