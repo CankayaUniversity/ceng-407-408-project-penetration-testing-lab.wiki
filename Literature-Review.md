@@ -18,7 +18,7 @@ The significance of Docker here is its power of enabling independence between ap
 
 # References
 
-[1] E. Byres, J.Low, “Page The Myths and Facts behind Cyber Security Risks for Industrial Control Systems” , p. 1-3
+[1] E. Byres, J.Low, “The Myths and Facts behind Cyber Security Risks for Industrial Control Systems” , p. 1-3
 
 [2] https://www.hackthebox.eu/ , https://www.vulnhub.com/ , http://overthewire.org/wargames/ Available: 13.11.2017
 
