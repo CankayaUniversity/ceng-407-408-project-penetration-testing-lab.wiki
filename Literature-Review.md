@@ -1,7 +1,8 @@
 # 1. Penetration Testing
 
-A penetration test is an authorized controlled attack on a computer system that aims to find security weaknesses, and ways to access data. An effective penetration test almost always involves one or more skilled hackers, who will attempt to gain access to your systems starting only with what a regular, unauthorized attacker might have. The level of starting access given to the testers and the scope of the test may vary from simply attacking a web application, to getting access to the office building by disguising yourself as maintenance workers, to breaking in during to night.
-Now, in many parts of the world, transactions of governments and banks are being done via internet and all the data is transferred to online servers. In this situation, providing security personnel with real experience in dealing with intruders, uncovering aspects of security policy that are lacking, providing feedback on the most at risk routes into your system, training developers to make fewer mistakes are crucial and highlights the significance of cyber security [1].
+A penetration test is an authorized controlled attack on a computer system that aims to find security weaknesses, and ways to access data. 
+An effective penetration test almost always involves one or more skilled hackers, who will attempt to gain access to your systems starting only with what a regular, unauthorized attacker might have. The level of starting access given to the testers and the scope of the test may vary from simply attacking a web application, to getting access to the office building by disguising yourself as maintenance workers, to breaking in during the night.
+In many parts of the world, transactions of governments and banks are being done via internet and all the data is transferred to online servers. In this situation, providing security personnel with real experience in dealing with intruders, uncovering aspects of security policy that are lacking, providing feedback on the most at risk routes into your system, training developers to make fewer mistakes are crucial and highlights the significance of cyber security [1].
 
 ## 1.1 Penetration Testing Laboratories
 
@@ -18,15 +19,22 @@ The significance of Docker here is its power of enabling independence between ap
 # References
 
 [1] E. Byres, J.Low, “Page The Myths and Facts behind Cyber Security Risks for Industrial Control Systems” , p. 1-3
+
 [2] https://www.hackthebox.eu/ , https://www.vulnhub.com/ , http://overthewire.org/wargames/ Available: 13.11.2017
+
 [3] https://www.owasp.org/index.php/SQL_Injection Available: 13.11.2017
+
 [4] C. Sharma, Dr.S.C. Jain, “SQL Injection Attacks on Web Applications” Page 12-68, Volume:4, Issue 3,March 2014
- [5] K. Natarajan, S. Subramani, “Generation of SQL-injection free secure algorithm to detect 
+
+[5] K. Natarajan, S. Subramani, “Generation of SQL-injection free secure algorithm to detect 
 and prevent SQL-injection attacks ”, Procedia Technology 4 ( 2012 ) 790 – 796 
+
 [6] S. Gupta, B.B.Gupta, “Smart XSS Attack Surveillance System for OSN in Virtualized Intelligence Network of Nodes of Fog Computing”, International Journal of Web Services Research, 2017, p.1-3
+
 [7] “Protecting Web Applications from Cross-Site Scripting Attacks”
 
 [8] Method and system for detection of remote file inclusion vulnerabilities
 
 [9] https://www.sans.org/reading-room/whitepapers/dns/securing-dns-zone-transfer-868
- [10] https://www.docker.com/what-docker
+
+[10] https://www.docker.com/what-docker
