@@ -215,7 +215,9 @@ Admin intentionally misconfigures the NFS Share and user uses this misconfigurat
 11. User makes that file executable and directory of that file is added to PATH variable. In this way, when this root owned script executed, instead of that bash command user created executable file will run with root permissions and user will gain a shell with root permissions.
 
 ### 5. Other Nonfunctional Requirements
+
 #### 5.1 Performance Requirements
+
 Since running Docker container use the resources of a PC like a virtual machine, before converting the configured machines into containers, lightweight operating systems and applications must be used.
  
 ### Appendix A: Glossary
