@@ -29,10 +29,10 @@ Utku TORAMAN – 201411061
 3.2 Hardware Interfaces  
 3.3 Software Interfaces  
 4. System Features  
-4.1 Configuration of vulnerabilities and exploit path of Computer
-4.2 Configuration of vulnerabilities and exploit path of Computer
-4.3 Configuration of vulnerabilities and exploit path of Computer
-4.4 Configuration of vulnerabilities and exploit path of Computer
+4.1 Configuration of vulnerabilities and exploit path of Computer  
+4.2 Configuration of vulnerabilities and exploit path of Computer  
+4.3 Configuration of vulnerabilities and exploit path of Computer  
+4.4 Configuration of vulnerabilities and exploit path of Computer  
 5. Other Nonfunctional Requirements    
 5.1 Performance Requirement  
 6. Appendix A: Glossary   
