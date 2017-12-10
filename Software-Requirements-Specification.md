@@ -63,30 +63,46 @@ In addition, creating a realistic network within the containers mimicking real w
 ### 2. Overall Description
 
 #### 2.1 Product Perspective
+
 Until today, penetration testing labs has already existed. Innovation in this project is using Docker containers instead of real servers or virtual machines. This project will consist of pre-configured Docker containers to simulate a network with two computers with different vulnerabilities. First, machines with vulnerabilities will be configured then they will be committed and pushed to Docker hub. Later, users need to install Docker on their machine to download our story driven virtual penetration testing laboratory and start their training from first computer in that network. Every computer has its own scenario to gather information about the vulnerability to proceed and connect to the next computer in the network.
 
-2.2 User Classes and Characteristics
-	There are two user classes in this project which are standard user and admin. Anyone who has installed Docker can download our container and use this training environment but this project is especially done for people who want to train in cyber security so in order to proceed in his training, the user of our lab needs to be experienced about exploits and must have a base network knowledge at least. Also, admin have to know entire topic for every machine in order to configure them. Since, users will be working on pre-configured machines there will be no interaction between admin and standard user.
-	
-2.3 Operating Environment
-	Since lab to be created is a Docker container, it is operating system and hardware independent.
-2.4 Design and Implementation Constraints
-	Docker has a free Community Edition but in order to host a container online from Docker cloud, a 5$ payment is necessary.
-2.5 User Documentation
-	This link is a tutorial for Docker installation: https://docs.docker.com/engine/installation/
-And for other Docker documents: https://docs.docker.com/
-2.6 Assumptions and Dependencies
-	Only dependency is Docker software.
- 
+#### 2.2 User Classes and Characteristics
 
-3. External Interface Requirements
-3.1 User Interface Requirements
-	The user can install Docker on Linux, Windows or MacOS but whichever operating system s/he will be using main user interface will be command line interface (CLI) of that operating system. There is no graphical user interface.
-3.2 Hardware Interfaces
-	To use CLI, a monitor and a keyboard is required beside the PC to use its CLI. Also, 2.5GB amount of memory and internet connection is required to download and run our container.
-3.3 Software Interfaces
-	Docker Community Edition need to be installed in order to download and use our container.
-4. System Features
+There are two user classes in this project which are standard user and admin. Anyone who has installed Docker can download our container and use this training environment but this project is especially done for people who want to train in cyber security so in order to proceed in his training, the user of our lab needs to be experienced about exploits and must have a base network knowledge at least. Also, admin have to know entire topic for every machine in order to configure them. Since, users will be working on pre-configured machines there will be no interaction between admin and standard user.
+	
+#### 2.3 Operating Environment
+
+Since lab to be created is a Docker container, it is operating system and hardware independent.
+
+#### 2.4 Design and Implementation Constraints
+
+Docker provides a free Community Edition but in order to host a container online from Docker cloud, a 5$ payment is 
+necessary.
+
+#### 2.5 User Documentation
+
+This is a link to a tutorial for Docker installation: https://docs.docker.com/engine/installation/  
+And for other Docker documents: https://docs.docker.com/
+
+#### 2.6 Assumptions and Dependencies
+
+The only dependency is Docker.
+ 
+### 3. External Interface Requirements
+#### 3.1 User Interface Requirements
+
+The users can install Docker on Linux, Windows or MacOS and the main user interface will be the command line interface (CLI) of their operating system. There is no graphical user interface.
+
+#### 3.2 Hardware Interfaces
+
+To use a CLI, a monitor and a keyboard is required. Also, 2.5GBs of memory and an internet connection is required to download and run our container.
+
+#### 3.3 Software Interfaces
+
+Docker Community Edition has to be installed in order to download and use our container.
+
+### 4. System Features
+
 The lab will consist of 2 sub networks that are connected to each other through only one machine in the lab. In order to do that, the user will have to pivot through that machine to access the other sub net. This can be done using IPtables that basically allows you to set network rules for any machine in the network [TBD: 2]. 
 4.1 Configuration of vulnerabilities and exploit path of Computer 1
 4.1.1	Brief Description
