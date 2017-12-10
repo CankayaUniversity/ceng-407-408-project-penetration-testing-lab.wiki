@@ -64,11 +64,11 @@ In addition, creating a realistic network within the containers mimicking real w
 
 #### 2.1 Product Perspective
 
-Until today, penetration testing labs has already existed. Innovation in this project is using Docker containers instead of real servers or virtual machines. This project will consist of pre-configured Docker containers to simulate a network with two computers with different vulnerabilities. First, machines with vulnerabilities will be configured then they will be committed and pushed to Docker hub. Later, users need to install Docker on their machine to download our story driven virtual penetration testing laboratory and start their training from first computer in that network. Every computer has its own scenario to gather information about the vulnerability to proceed and connect to the next computer in the network.
+Currently, penetration testing labs already exist. The innovation in this project is using Docker containers instead of real servers or virtual machines. This project will consist of pre-configured Docker containers to simulate a network with two computers with different vulnerabilities. Firstly, machines with vulnerabilities will be configured, then they will be committed and pushed to Docker hub. Later, users need to install Docker on their machine to download our story driven virtual penetration testing laboratory and start their training from the first computer in that network. Every computer has its own scenario to gather information about the vulnerability to proceed and connect to the next computer in the network.
 
 #### 2.2 User Classes and Characteristics
 
-There are two user classes in this project which are standard user and admin. Anyone who has installed Docker can download our container and use this training environment but this project is especially done for people who want to train in cyber security so in order to proceed in his training, the user of our lab needs to be experienced about exploits and must have a base network knowledge at least. Also, admin have to know entire topic for every machine in order to configure them. Since, users will be working on pre-configured machines there will be no interaction between admin and standard user.
+There are two user classes in this project, and they are standard user and admin. Anyone who has installed Docker can download our container and use this training environment, however this project is especially aimed at people who want to train in cyber security. Thus, in order to proceed in their training, the users of our lab need to be experienced in exploits and must have a base networking knowledge at the very least. Also, the admins have to know the entire topic for every machine in order to configure them. Since, users will be working on pre-configured machines there will be no interaction between the admins and standard users.
 	
 #### 2.3 Operating Environment
 
@@ -89,6 +89,7 @@ And for other Docker documents: https://docs.docker.com/
 The only dependency is Docker.
  
 ### 3. External Interface Requirements
+
 #### 3.1 User Interface Requirements
 
 The users can install Docker on Linux, Windows or MacOS and the main user interface will be the command line interface (CLI) of their operating system. There is no graphical user interface.
@@ -104,118 +105,120 @@ Docker Community Edition has to be installed in order to download and use our co
 ### 4. System Features
 
 The lab will consist of 2 sub networks that are connected to each other through only one machine in the lab. In order to do that, the user will have to pivot through that machine to access the other sub net. This can be done using IPtables that basically allows you to set network rules for any machine in the network [TBD: 2]. 
-4.1 Configuration of vulnerabilities and exploit path of Computer 1
-4.1.1	Brief Description
+
+#### 4.1 Configuration of vulnerabilities and exploit path of Computer 1
+##### 4.1.1 Brief Description
 
 Admin must configure a web site to be hosted on this computer with a SQLi vulnerability and create a buffer overflow vulnerable code. User must find and exploit this vulnerability to gain access to host of this website and then find the buffer overflow vulnerability and exploit it to access root privilege shell. After user has root privileges then he can find necessary information related to the storyline and gather IP number of the next computer in the network.
 
-4.1.2	Vulnerability and Configuration
+##### 4.1.2 Vulnerability and Configuration
 
-1) To host the website, mysql, php and apache2 services must be downloaded and installed to the hosted Linux (Ubuntu) container.
-2) Linux Apache MySql PHP (LAMP) must be configured to run integrated with each other.
-3) Hosted website moved to web-root directory (for apache2 the path is: /var/www/html).
-4) Intentionally, user inputs coming from the query done in Login.php will not be sanitized and used directly in the query that is used in back-end to enable SQLi login bypass vulnerability.
-5) A new rule added to IP tables to serve SSHDaemon on IPv6.
-6) A buffer-overflow vulnerable C code shall be written and compiled. After compilation created executable file, suid and x bits are set to this file. The file then is placed between suid binaries in the system. Last, C source code of that executable is deleted.
+1. To host the website, mysql, php and apache2 services must be downloaded and installed to the hosted Linux (Ubuntu) container.
+2. Linux Apache MySql PHP (LAMP) must be configured to run integrated with each other.
+3. Hosted website moved to web-root directory (for apache2 the path is: /var/www/html).
+4. Intentionally, user inputs coming from the query done in Login.php will not be sanitized and used directly in the query that is used in back-end to enable SQLi login bypass vulnerability.
+5. A new rule added to IP tables to serve SSHDaemon on IPv6.
+6. A buffer-overflow vulnerable C code shall be written and compiled. After compilation created executable file, suid and x bits are set to this file. The file then is placed between suid binaries in the system. Last, C source code of that executable is deleted.
 
-4.1.3	Exploitation Path
+##### 4.1.3 Exploitation Path
 
-1) User enumerates the machine to find running services.
-2) As a result of enumeration user finds hosted website.
-3) User enumerates website and reaches to login page of the website.
-4) User injects SQL queries with username and password strings to check if there is any SQLi vulnerability.
-5) Then user gains unauthorized access by SQLi login bypass.
-6) User finds SSH private key in the website.
-7) User finds that SSH daemon is hosted on IPv6 and connects to SSH port on IPv6 with found key.
-8) After user gains initial shell, s/he does port enumeration process and finds the buffer overflow vulnerable root privileged executable binary file.
-9) User does reverse engineering on suid binary to exploit the buffer overflow vulnerability and gains access to root privileged shell.
+1. User enumerates the machine to find running services.
+2. As a result of enumeration user finds hosted website.
+3. User enumerates website and reaches to login page of the website.
+4. User injects SQL queries with username and password strings to check if there is any SQLi vulnerability.
+5. Then user gains unauthorized access by SQLi login bypass.
+6. User finds SSH private key in the website.
+7. User finds that SSH daemon is hosted on IPv6 and connects to SSH port on IPv6 with found key.
+8. After user gains initial shell, s/he does port enumeration process and finds the buffer overflow vulnerable root privileged executable binary file.
+9. User does reverse engineering on suid binary to exploit the buffer overflow vulnerability and gains access to root privileged shell.
 	After gaining this shell then user can find necessary information in that computer to connect to next computer.
 
-4.2 Configuration of vulnerabilities and exploit path of Computer 2
-4.2.1	Brief Description
+#### 4.2 Configuration of vulnerabilities and exploit path of Computer 2
+
+##### 4.2.1 Brief Description
 
 User need to anonymously connect to FTP server and exploit a buffer overflow vulnerability hosted on the remote service and exploits a cronjob to gain root access. After gaining root access user gets a hint about port knocking for connecting to 3rd computer.
 
-4.2.2	Vulnerability and Configuration
+##### 4.2.2 Vulnerability and Configuration
 
-1) Buffer-overflow vulnerable C code is written and hosted as a remote service on the server.
-2) FTP server is set-up. FTP configuration file must be edited to allow anonymous login access and saved.
-3) A cronjob is set to run a bash script in a specific directory for once in a minute.
+1. Buffer-overflow vulnerable C code is written and hosted as a remote service on the server.
+2. FTP server is set-up. FTP configuration file must be edited to allow anonymous login access and saved.
+3. A cronjob is set to run a bash script in a specific directory for once in a minute.
 
-4.2.3	Exploitation Path
+##### 4.2.3 Exploitation Path
 
-1) User enumerates the server to find running services.
-2) User finds out that FTP port is open.
-3) User connects to FTP port and tries to login anonymously.
-4) After User logins succesfuly, downloads suspicious C source code and bash script from the server.
-5) User finds out that source code to be serving remotely on the server.
-6) User connects to necessary service remotely and checks the functionality.
-7) User finds buffer-overflow vulnerability in that source code.
-8) User exploits that vulnerability and gains initial shell.
-9) With post-enumeration result user finds a cronjob which executes every minute.
-10) User finds that cronjob executes a bash script under a specific directory.
-11) User modifies that file and next execution of that cronjob will spawn a new shell for the user.
-12)  To spawn that new shell, user must set up a listener on the server and necessary cronjob should be moved in. Then user catches the reverse shell that spawned with root privileges and gains root access.
-13) User finds a note including a hint for 3rd computer.
+1. User enumerates the server to find running services.
+2. User finds out that FTP port is open.
+3. User connects to FTP port and tries to login anonymously.
+4. After User logins succesfuly, downloads suspicious C source code and bash script from the server.
+5. User finds out that source code to be serving remotely on the server.
+6. User connects to necessary service remotely and checks the functionality.
+7. User finds buffer-overflow vulnerability in that source code.
+8. User exploits that vulnerability and gains initial shell.
+9. With post-enumeration result user finds a cronjob which executes every minute.
+10. User finds that cronjob executes a bash script under a specific directory.
+11. User modifies that file and next execution of that cronjob will spawn a new shell for the user.
+12.  To spawn that new shell, user must set up a listener on the server and necessary cronjob should be moved in. Then user catches the reverse shell that spawned with root privileges and gains root access.
+13. User finds a note including a hint for 3rd computer.
 
-4.3 Configuration of vulnerabilities and exploit path of Computer 3
-4.3.1	Brief Description
+#### 4.3 Configuration of vulnerabilities and exploit path of Computer 3
+##### 4.3.1 Brief Description
 
 Admin configures port knocking service and downloads and installs a text editor with a version which is vulnerable to shell escape attack. User must gain access to server with port knocking and after gaining an initial shell he must use shell escape method to spawn a shell and gain root access.
 
-4.3.2	Vulnerability and Configuration
+##### 4.3.2 Vulnerability and Configuration
 
-1) Admin downloads and configures port knocking service.
-2) Admin configures the LAMP server must to run integrated with each other.
-3) Files that are going to be hosted on the website are moved into web-root directory.
-4) For allowing remote code execution, input sanitization will not be done on websites functionality back-end.
-5) A shell escape attack vulnerable version of text editor must be installed by admin.
+1. Admin downloads and configures port knocking service.
+2. Admin configures the LAMP server must to run integrated with each other.
+3. Files that are going to be hosted on the website are moved into web-root directory.
+4. For allowing remote code execution, input sanitization will not be done on websites functionality back-end.
+5. A shell escape attack vulnerable version of text editor must be installed by admin.
 
-4.3.3	Exploitation Path
+##### 4.3.3 Exploitation Path
 
-1) User enumerates the computer and finds the services running services on it.
-2) User need to use the hint given on previous machine to implement port knocking.
-3) After necessary port knocking process is done, user enumerates server again and finds a hosted website on the server.
-4) User enumerates the site and finds a functionality is vulnerable to remote command execution
-5) User exploits this vulnerability to gain reverse shell from the website.
-6) User does post enumeration after gaining initial shell.
-7) With post enumeration results user finds out that s/he can run some high privilege commands without sudo password.
-8) The command user can run provides editing a specific file with a text editor.
-9) After running that command and opening the text editor, user tries to spawn a shell with shell escape method.
-10) User gains root access after these processes.
+1. User enumerates the computer and finds the services running services on it.
+2. User need to use the hint given on previous machine to implement port knocking.
+3. After necessary port knocking process is done, user enumerates server again and finds a hosted website on the server.
+4. User enumerates the site and finds a functionality is vulnerable to remote command execution
+5. User exploits this vulnerability to gain reverse shell from the website.
+6. User does post enumeration after gaining initial shell.
+7. With post enumeration results user finds out that s/he can run some high privilege commands without sudo password.
+8. The command user can run provides editing a specific file with a text editor.
+9. After running that command and opening the text editor, user tries to spawn a shell with shell escape method.
+10. User gains root access after these processes.
 
-4.4 Configuration of vulnerabilities and exploit path of Computer 4
-4.4.1	Brief Description
+#### 4.4 Configuration of vulnerabilities and exploit path of Computer 4
+##### 4.4.1 Brief Description
 
 Admin intentionally misconfigures the NFS Share and user uses this misconfiguration to access to server. Then user finds a bash script with root privilege and gains root access with it. 
 
-4.4.2	Vulnerability and Configuration
+##### 4.4.2 Vulnerability and Configuration
 
-1) Admin setups SSH Service.
-2) Admin installs and configures RPC-Bind Port Mapper service.
-3) Admin prepares NFS Shares and does necessary configurations on them.
-4) Admin creates a simple bash script.
+1. Admin setups SSH Service.
+2. Admin installs and configures RPC-Bind Port Mapper service.
+3. Admin prepares NFS Shares and does necessary configurations on them.
+4. Admin creates a simple bash script.
  
 
-4.4.3	Exploitation Path
+##### 4.4.3 Exploitation Path
 
-1)	User enumerates the computer and finds running services.
-2)	After enumeration user finds out that a RPC-Bind (Port Mapper) service is being served.
-3)	User enumerates the service and observes publicly available NFS-Shares.
-4)	User downloads these Shares and enumerates in his/her own computer.
-5)	In order the user to enumerate these files, the permissions must be same with the owner of the Share. 
-6)	After user done necessary settings, NFS-Share can be examined in user’s computer.
-7)	User places his/her created SSH key with required arrangements and connects to server with SSH.
-8)	User does post enumeration after gaining initial shell and explores a bash script with root permissions.
-9)	After user observes that script, s/he examines that it is a single line simple bash command.
-10)	User creates a file with exact same name of that used bash command and writes shell spawning bash command to that file and saves.
-11)	User makes that file executable and directory of that file is added to PATH variable. In this way, when this root owned script executed, instead of that bash command user created executable file will run with root permissions and user will gain a shell with root permissions.
+1. User enumerates the computer and finds running services.
+2. After enumeration user finds out that a RPC-Bind (Port Mapper) service is being served.
+3. User enumerates the service and observes publicly available NFS-Shares.
+4. User downloads these Shares and enumerates in his/her own computer.
+5. In order the user to enumerate these files, the permissions must be same with the owner of the Share. 
+6. After user done necessary settings, NFS-Share can be examined in user’s computer.
+7. User places his/her created SSH key with required arrangements and connects to server with SSH.
+8. User does post enumeration after gaining initial shell and explores a bash script with root permissions.
+9. After user observes that script, s/he examines that it is a single line simple bash command.
+10. User creates a file with exact same name of that used bash command and writes shell spawning bash command to that file and saves.
+11. User makes that file executable and directory of that file is added to PATH variable. In this way, when this root owned script executed, instead of that bash command user created executable file will run with root permissions and user will gain a shell with root permissions.
 
-5. Other Nonfunctional Requirements
-5.1 Performance Requirements
-	Since running Docker container use the resources of a PC like a virtual machine, before converting the configured machines into containers, lightweight operating systems and applications must be used.
+### 5. Other Nonfunctional Requirements
+#### 5.1 Performance Requirements
+Since running Docker container use the resources of a PC like a virtual machine, before converting the configured machines into containers, lightweight operating systems and applications must be used.
  
-Appendix A: Glossary
+### Appendix A: Glossary
 
 Admin:
 Bash Script:
@@ -256,7 +259,8 @@ Service Daemon:
 Shell Escape Attack:
 Shell Spawn:
 
-Appendix B: To Be Determined List
+### Appendix B: To Be Determined List
+
 [TBD:1] Computer number in network will be increased, how much different computers are going to be added and all of their vulnerabilities and how are they going to be configured will be determined later.
 [TBD:2] We are yet to decide which of the 2 computers from the sub nets will be used for that purpose.
 
