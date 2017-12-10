@@ -263,6 +263,6 @@ Shell Spawn:
 
 ### Appendix B: To Be Determined List
 
-[TBD:1] Computer number in network will be increased, how much different computers are going to be added and all of their vulnerabilities and how are they going to be configured will be determined later.
-[TBD:2] We are yet to decide which of the 2 computers from the sub nets will be used for that purpose.
+[TBD:1] Computer number in network will be increased, how much different computers are going to be added and all of their vulnerabilities and how are they going to be configured will be determined later.  
+[TBD:2] We have yet to decide which of the 2 computers from the sub nets will be used for that purpose.
 
