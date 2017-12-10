@@ -1,64 +1,63 @@
+# **Software Requirements Specification For Story Driven, Platform and Hardware Independent Cyber Security Training Environment**
 
-
-Software Requirements Specification
-For
-Story Driven, Platform and Hardware Independent Cyber Security Training Environment
-
-
-
-Çankaya University Faculty of Engineering
-Computer Engineering Department
-
-
-
+## Çankaya University Faculty of Engineering
+## Computer Engineering Department
 
 Prepared by:
-Sina Barış AYDIN – 201411007
-Altuğ BOZKURT – 201311010
-Utku TORAMAN – 201411061
+
+Sina Barış AYDIN – 201411007  
+Altuğ BOZKURT – 201311010  
+Utku TORAMAN – 201411061  
+
 8/12/2017
- 
 
-Contents
-1. Introduction	3
-1.1Purpose	3
-1.2 Intended Audience and Reading Suggestions	3
-1.3 Product Scope	3
-2. Overall Description	4
-2.1 Product Perspective	4
-2.2 User Classes and Characteristics	4
-2.3 Operating Environment	4
-2.4 Design and Implementation Constraints	4
-2.5 User Documentation	4
-2.6 Assumptions and Dependencies	4
-3. External Interface Requirements	5
-3.1 User Interface Requirements	5
-3.2 Hardware Interfaces	5
-3.3 Software Interfaces	5
-4. System Features	5
-4.1 Configuration of vulnerabilities and exploit path of Computer 1	5
-4.2 Configuration of vulnerabilities and exploit path of Computer 2	6
-4.3 Configuration of vulnerabilities and exploit path of Computer 3	7
-4.4 Configuration of vulnerabilities and exploit path of Computer 4	8
-5. Other Nonfunctional Requirements	9
-5.1 Performance Requirements	9
-Appendix A: Glossary	10
-Appendix B: To Be Determined List	11
+### Contents
 
- 
+1. Introduction   
+1.1 Purpose  
+1.2 Intended Audience and Reading Suggestions  
+1.3 Product Scope  
+2. Overall Description  
+2.1 Product Perspective  
+2.2 User Classes and Characteristics  
+2.3 Operating Environment  
+2.4 Design and Implementation Constraints  
+2.5 User Documentation  
+2.6 Assumptions and Dependencies  
+3. External Interface Requirements  
+3.1 User Interface Requirements  
+3.2 Hardware Interfaces  
+3.3 Software Interfaces  
+4. System Features  
+4.1 Configuration of vulnerabilities and exploit path of Computer
+4.2 Configuration of vulnerabilities and exploit path of Computer
+4.3 Configuration of vulnerabilities and exploit path of Computer
+4.4 Configuration of vulnerabilities and exploit path of Computer
+5. Other Nonfunctional Requirements    
+5.1 Performance Requirement  
+6. Appendix A: Glossary   
+7. Appendix B: To Be Determined List
 
-1. Introduction
-1.1Purpose
-Today, cyber security is an internationally important issue. Therefore, many countries concentrated on training cyber security professionals and to encourage people for this training, there are hackathons and capture the flag (CTF) competitions being organized. These competitions run on servers which are specifically configured for this purpose. Also virtual machines can be used for this purpose. This project aims to create a cross-platform environment to learn and practice penetration testing skills with captivating storylines while taking community feedback every step of the way to increase usability of the machines and enhance the education stage.
-1.2 Intended Audience and Reading Suggestions
-	Since this project is about intentionally configuring computers or applications running on them with vulnerabilities, functional requirements of this project are explained in a different way than using use case, class or functional diagrams. This is because the product itself is not a software, it is a whole computer system. Instead of that diagrams, vulnerabilities and predicted exploitation paths are clearly explained to help configuration methods to be understood well. 
-	In the system features part, vulnerabilities and exploitation paths of four connected computers in the training environment is explained in four parts [TBD: 1]. These parts includes step by step explanation of vulnerability for developer and exploitation path that user need to follow to access next computer in the network.
-1.3 Product Scope
+    
+### 1. Introduction
+
+#### 1.1 Purpose
+
+Today, cyber security has become an internationally critical issue. As a result, many countries have concentrated on training cyber security professionals and in attempts to encourage people for this training, are organizing hackathons and capture the flag (CTF) competitions. These competitions run on servers and virtual machines that are specifically configured for this purpose.  This project aims to create a cross-platform environment to learn and practice penetration testing skills with engaging storylines, while taking community feedback every step of the way to increase usability of the machines and increase the educational value.
+
+#### 1.2 Intended Audience and Reading Suggestions
+
+Since this project is about intentionally configuring computers or applications running on them with vulnerabilities, functional requirements of this project are explained in a way different than using use case, class or functional diagrams. This is because the product itself is not just software, but a whole computer system. Instead of diagrams, vulnerabilities and predicted exploitation paths are clearly explained to help configuration methods be understood adequately.  
+In the system features part, vulnerabilities and exploitation paths of four connected computers in the training environment is explained in four parts [TBD: 1]. These parts include step by step explanations of vulnerabilities for developers and exploitation paths that users need to follow in order to gain access to the next computer in the network.
+
+### 1.3 Product Scope
+
 Cyber security is a domain which is constantly renewed and has many subdomains like cryptology, forensics, reverse engineering, mobile and networking. In order to be an expert in cyber security, all latest topics need to be followed and all of its subdomains must be fully known. Therefore, it is crucial to start learning from early. Besides, vulnerabilities are very diverse and they are spread on a very wide platform, some of them depends on the operating system, some of them depends on an older version of the program so it is difficult to create a training simulation environment in a single platform for penetration testing learners.
 One way to create these training environments is to set-up pre-configured real servers but this is expensive, another way is to create virtual machines and host them and one other way is to use Docker containers. Target of the project is to create this training environment as Docker containers for making it easier for developers to configure computers and making it cheaper than real servers and easy to use for users because containers are hardware and operating system independent.
 Also, creating a realistic network within the containers like in real world networks and amalgamating this pre-configured vulnerable on purpose computers with a storyline builds up more motivation to foster people for learning cyber security and increase training efficiency. Last, deliberately chosen vulnerabilities will be from all possible subdomains to show beginners what cyber security is like.
-2. Overall Description
-2.1 Product Perspective
+
+### 2. Overall Description
+#### 2.1 Product Perspective
 Until today, penetration testing labs has already existed. Innovation in this project is using Docker containers instead of real servers or virtual machines. This project will consist of pre-configured Docker containers to simulate a network with two computers with different vulnerabilities. First, machines with vulnerabilities will be configured then they will be committed and pushed to Docker hub. Later, users need to install Docker on their machine to download our story driven virtual penetration testing laboratory and start their training from first computer in that network. Every computer has its own scenario to gather information about the vulnerability to proceed and connect to the next computer in the network.
 
 2.2 User Classes and Characteristics
