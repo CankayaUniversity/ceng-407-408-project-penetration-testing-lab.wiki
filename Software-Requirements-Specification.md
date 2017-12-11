@@ -68,11 +68,11 @@ Currently, penetration testing labs already exist. The innovation in this projec
 
 #### 2.2 User Classes and Characteristics
 
-There are two user classes in this project, and they are standard user and admin. Anyone who has installed Docker can download our container and use this training environment, however this project is especially aimed at people who want to train in cyber security. Thus, in order to proceed in their training, the users of our lab need to be experienced in exploits and must have a base networking knowledge at the very least. Also, the admins have to know the entire topic for every machine in order to configure them. Since, users will be working on pre-configured machines there will be no interaction between the admins and standard users.
+There are two user classes in this project, being standard user and admin. Anyone who has installed Docker can download our container and use this training environment, however this project is especially aimed at people who want to train in cyber security. Thus, in order to proceed in their training, the users of our lab need to be experienced in exploits and must have a base networking knowledge at the very least. Also, the admins have to know the entire topic for every machine in order to configure them. Since, users will be working on pre-configured machines there will be no interaction between the admins and standard users.
 	
 #### 2.3 Operating Environment
 
-Since lab to be created is a Docker container, it is operating system and hardware independent.
+Since the lab to be created is a Docker container, it is operating system and hardware independent.
 
 #### 2.4 Design and Implementation Constraints
 
@@ -113,7 +113,7 @@ Admin must configure a web site to be hosted on this computer with a SQLi vulner
 
 ##### 4.1.2 Vulnerability and Configuration
 
-1. To host the website, mysql, php and apache2 services must be downloaded and installed to the hosted Linux (Ubuntu) container.
+1. To host the website mysql, php and apache2 services must be downloaded and installed to the hosted Linux (Ubuntu) container.
 2. Linux Apache MySql PHP (LAMP) must be configured to run integrated with each other.
 3. Hosted website moved to web-root directory (for apache2 the path is: /var/www/html).
 4. Intentionally, user inputs coming from the query done in Login.php will not be sanitized and used directly in the query that is used in back-end to enable SQLi login bypass vulnerability.
