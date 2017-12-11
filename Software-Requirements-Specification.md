@@ -29,10 +29,10 @@ Utku TORAMAN – 201411061
 3.2 Hardware Interfaces  
 3.3 Software Interfaces  
 4. System Features  
-4.1 Configuration of vulnerabilities and exploit path of Computer  
-4.2 Configuration of vulnerabilities and exploit path of Computer  
-4.3 Configuration of vulnerabilities and exploit path of Computer  
-4.4 Configuration of vulnerabilities and exploit path of Computer  
+4.1 Configuration of vulnerabilities and exploit path of Computer-1  
+4.2 Configuration of vulnerabilities and exploit path of Computer-2  
+4.3 Configuration of vulnerabilities and exploit path of Computer-3  
+4.4 Configuration of vulnerabilities and exploit path of Computer-4  
 5. Other Nonfunctional Requirements    
 5.1 Performance Requirement  
 6. Appendix A: Glossary   
@@ -106,7 +106,7 @@ Docker Community Edition has to be installed in order to download and use our co
 
 The lab will consist of two sub networks that are connected to each other through only one machine in the lab. In order to do that, the user will have to pivot through that machine to access the other sub net. This can be done using IPtables that basically allows you to set network rules for any machine in the network [TBD: 2]. 
 
-#### 4.1 Configuration of vulnerabilities and exploit path of Computer 1
+#### 4.1 Configuration of vulnerabilities and exploit path of Computer-1
 ##### 4.1.1 Brief Description
 
 Admin must configure a web site to be hosted on this computer with a SQLi vulnerability and create a buffer overflow vulnerable code. User must find and exploit this vulnerability to gain access to host of this website and then find the buffer overflow vulnerability and exploit it to access root privilege shell. After user has root privileges then he can find necessary information related to the storyline and gather IP number of the next computer in the network.
@@ -133,7 +133,7 @@ Admin must configure a web site to be hosted on this computer with a SQLi vulner
 9. User does reverse engineering on suid binary to exploit the buffer overflow vulnerability and gains access to root privileged shell.
 	After gaining this shell then user can find necessary information in that computer to connect to next computer.
 
-#### 4.2 Configuration of vulnerabilities and exploit path of Computer 2
+#### 4.2 Configuration of vulnerabilities and exploit path of Computer-2
 
 ##### 4.2.1 Brief Description
 
@@ -161,7 +161,7 @@ User need to anonymously connect to FTP server and exploit a buffer overflow vul
 12.  To spawn that new shell, user must set up a listener on the server and necessary cronjob should be moved in. Then user catches the reverse shell that spawned with root privileges and gains root access.
 13. User finds a note including a hint for 3rd computer.
 
-#### 4.3 Configuration of vulnerabilities and exploit path of Computer 3
+#### 4.3 Configuration of vulnerabilities and exploit path of Computer-3
 ##### 4.3.1 Brief Description
 
 Admin configures port knocking service and downloads and installs a text editor with a version which is vulnerable to shell escape attack. User must gain access to server with port knocking and after gaining an initial shell he must use shell escape method to spawn a shell and gain root access.
@@ -187,10 +187,10 @@ Admin configures port knocking service and downloads and installs a text editor 
 9. After running that command and opening the text editor, user tries to spawn a shell with shell escape method.
 10. User gains root access after these processes.
 
-#### 4.4 Configuration of vulnerabilities and exploit path of Computer 4
+#### 4.4 Configuration of vulnerabilities and exploit path of Computer-4
 ##### 4.4.1 Brief Description
 
-Admin intentionally misconfigures the NFS Share and user uses this misconfiguration to access to server. Then user finds a bash script with root privilege and gains root access with it. 
+Admin intentionally misconfigures the NFS Share and user uses this misconfiguration to access the server. Then user finds a bash script with root privilege and gains root access with it. 
 
 ##### 4.4.2 Vulnerability and Configuration
 
