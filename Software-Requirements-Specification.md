@@ -299,12 +299,12 @@ cryptography and challenge-response authentication.
 Secure Shell (SSH): SSH, also known as Secure Socket Shell, is a network protocol that provides
 administrators with a secure way to access a remote computer.  
 Standard User: User with restricted permissions.  
-Sub Network: A part of a larger network such as the Internet.  
-Suid Bit: SUID (Set owner User ID up on execution) is a special type of file permissions given to
+**Sub Network:** A part of a larger network such as the Internet.  
+**Suid Bit**: SUID (Set owner User ID up on execution) is a special type of file permissions given to
 a file.  
-Virtual Machine: A virtual machine (VM) is an operating system (OS) or application
+**Virtual Machine:** A virtual machine (VM) is an operating system (OS) or application
 environment that is installed on software, which imitates dedicated hardware.  
-Vulnerability: A vulnerability is a weakness which allows an attacker to reduce a system's
+**Vulnerability:** A vulnerability is a weakness which allows an attacker to reduce a system's
 information assurance.  
 
 ### Appendix B: To Be Determined List
