@@ -222,71 +222,71 @@ Since running Docker container use the resources of a PC like a virtual machine,
  
 ### Appendix A: Glossary
 
-Admin: A person responsible for running technically advanced information systems. Short for
+**Admin:** A person responsible for running technically advanced information systems. Short for
 Administrator.  
-Bash: Bash is a Unix Shell and command language written by Brian Fox for the GNU Project as
+**Bash:** Bash is a Unix Shell and command language written by Brian Fox for the GNU Project as
 a free software replacement for the Bourne shell.  
-Buffer-overflow: Buffer-overflow is an anomaly where a program, while writing data to a buffer,
+**Buffer-overflow:** Buffer-overflow is an anomaly where a program, while writing data to a buffer,
 overruns the buffer’s boundary and overwrites adjacent memory locations.  
-Capture The Flag: Is a special kind of information security competitions. There are three common
+**Capture The Flag:** Is a special kind of information security competitions. There are three common
 types of CTFs: Jeopardy, Attack-Defence and mixed.  
-Cron-job: The software utility cron is a time-based job scheduler in Unix-like computer operating
+**Cron-job:** The software utility cron is a time-based job scheduler in Unix-like computer operating
 systems.  
-Cross-Platform: Able to be used on different types of computers or with different software
+**Cross-Platform:** Able to be used on different types of computers or with different software
 packages.  
-Cryptograpgy: The study of codes, or the art of writing and solving them.  
-Cyber Security: Cybersecurity is the body of technologies, processes and practices designed to
+**Cryptograpgy:** The study of codes, or the art of writing and solving them.  
+**Cyber Security:** Cybersecurity is the body of technologies, processes and practices designed to
 protect networks, computers, programs and data from attack, damage or unauthorized access. In a
 computing context, security includes both cyber security and physical security.  
-Daemon: In multitasking computer operating systems, a daemon is a computer program that runs
+**Daemon:** In multitasking computer operating systems, a daemon is a computer program that runs
 as a background process, rather than being under the direct control of an interactive user.  
-Docker Container: A standardized unit of software. Package software into standardized units for
+**Docker Container:** A standardized unit of software. Package software into standardized units for
 development, shipment and deployment.  
-Docker Hub: Docker Hub is a cloud-based registry service which allows you to link to code
+**Docker Hub:** Docker Hub is a cloud-based registry service which allows you to link to code
 repositories, build your images and test them, stores manually pushed images, and links to Docker
 Cloud so you can deploy images to your hosts.  
-Docker: Docker is the company driving the container movement and the only container platform
+**Docker:** Docker is the company driving the container movement and the only container platform
 provider to address every application across the hybrid cloud.  
-Enumeration: Is a complete, ordered listing of all the items in a collection.  
-Exploit: A software tool designed to take advantage of a flaw in a computer system, typically for
+**Enumeration:** Is a complete, ordered listing of all the items in a collection.  
+**Exploit:** A software tool designed to take advantage of a flaw in a computer system, typically for
 malicious purposes such as installing malware.  
-Forensic: Scientific tests or techniques used in connection with the detection of crime.  
-File Transfer Protocol (FTP) : The File Transfer Protocol (FTP) is the standard network protocol
+**Forensic:** Scientific tests or techniques used in connection with the detection of crime.  
+**File Transfer Protocol (FTP) :** The File Transfer Protocol (FTP) is the standard network protocol
 used for the transfer of computer files between a client and server on a computer network.  
 Hackathon: An event, typically lasting several days, in which a large number of people meet to
 engage in collaborative computer programming.  
-Hardware: Computer hardware is the physical parts or components of a computer, such as the
+**Hardware:** Computer hardware is the physical parts or components of a computer, such as the
 monitor, keyboard, computer data storage, graphic card, sound card and motherboard.  
-Initial Shell: First shell user gets to execute arbitrary commands on the system.  
-Lightweight System: The term lightweight is sometimes applied to a program, protocol, device,
+**Initial Shell:** First shell user gets to execute arbitrary commands on the system.  
+**Lightweight System:** The term lightweight is sometimes applied to a program, protocol, device,
 or anything that is relatively simpler or faster or that has fewer parts than something else.  
-Network: A group or system of interconnected computers.  
-Network File System (NFS): The Network File System (NFS) is a client/server application that
+**Network:** A group or system of interconnected computers.  
+**Network File System (NFS):** The Network File System (NFS) is a client/server application that
 lets a computer user view and optionally store and update files on a remote computer as though
 they were on the user's own computer.  
 Operating System: The low-level software that supports a computer's basic functions, such as
 scheduling tasks and controlling peripherals.  
-Penetration Testing: A penetration test, colloquially known as a pen test, is an authorized
+**Penetration Testing:** A penetration test, colloquially known as a pen test, is an authorized
 simulated attack on a computer system, performed to evaluate the security of the system.  
-Port: A port is an endpoint of communication in an operating system.  
-Port Knocking: Port knocking is a method of externally opening ports on a firewall by generating
+**Port:** A port is an endpoint of communication in an operating system.  
+**Port Knocking:** Port knocking is a method of externally opening ports on a firewall by generating
 a connection attempt on a set of prespecified closed ports.  
-Privilege: A special right, advantage, or immunity granted or available only to a particular person
+**Privilege:** A special right, advantage, or immunity granted or available only to a particular person
 or group.  
-Remote Code Execution: Remote code execution is the ability an attacker has to access someone
+**Remote Code Execution:** Remote code execution is the ability an attacker has to access someone
 else's computing device and make changes, no matter where the device is geographically located.  
-Reverse Engineering: The reproduction of another manufacturer's product following detailed
+**Reverse Engineering:** The reproduction of another manufacturer's product following detailed
 examination of its construction or composition.  
-Root Privilege (Root Permission): A permission level that grants access to every possible
+**Root Privilege (Root Permission):** A permission level that grants access to every possible
 authorization on computer.  
-RPC-Bind: A close analog of BIND service.  
-Sanitization: Process made to prevent code injection problems.  
-Server: A server is a computer program that provides services to other computer programs (and
+**RPC-Bind:** A close analog of BIND service.  
+**Sanitization:** Process made to prevent code injection problems.  
+**Server:** A server is a computer program that provides services to other computer programs (and
 their users) in the same or other computers.  
-Shell: A Unix shell is a command-line interpreter or shell that provides a traditional Unix-like
+**Shell:** A Unix shell is a command-line interpreter or shell that provides a traditional Unix-like
 command line user interface.  
-Shell Escape Attack: Escape and stringify an array of arguments to be executed on the shell.  
-Shell Script: A shell script is a computer program designed to be run by the Unix shell, a
+**Shell Escape Attack:** Escape and stringify an array of arguments to be executed on the shell.  
+**Shell Script:** A shell script is a computer program designed to be run by the Unix shell, a
 command-line interpreter.  
 **Shell Spawn:** Calling a shell to communicate with kernel directly.  
 **SQL Injection Attack (SQLi):** SQL Injection (SQLi) refers to an injection attack wherein an
