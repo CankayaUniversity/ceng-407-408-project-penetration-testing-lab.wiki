@@ -104,7 +104,7 @@ Docker Community Edition has to be installed in order to download and use our co
 
 ### 4. System Features
 
-The lab will consist of 2 sub networks that are connected to each other through only one machine in the lab. In order to do that, the user will have to pivot through that machine to access the other sub net. This can be done using IPtables that basically allows you to set network rules for any machine in the network [TBD: 2]. 
+The lab will consist of two sub networks that are connected to each other through only one machine in the lab. In order to do that, the user will have to pivot through that machine to access the other sub net. This can be done using IPtables that basically allows you to set network rules for any machine in the network [TBD: 2]. 
 
 #### 4.1 Configuration of vulnerabilities and exploit path of Computer 1
 ##### 4.1.1 Brief Description
@@ -288,15 +288,15 @@ command line user interface.
 Shell Escape Attack: Escape and stringify an array of arguments to be executed on the shell.  
 Shell Script: A shell script is a computer program designed to be run by the Unix shell, a
 command-line interpreter.  
-Shell Spawn: Calling a shell to communicate with kernel directly.  
-SQL Injection Attack (SQLi): SQL Injection (SQLi) refers to an injection attack wherein an
+**Shell Spawn:** Calling a shell to communicate with kernel directly.  
+**SQL Injection Attack (SQLi):** SQL Injection (SQLi) refers to an injection attack wherein an
 attacker can execute malicious SQL statements (also commonly referred to as a malicious payload)
 that control a web application’s database server (also commonly referred to as a Relational
 Database Management System – RDBMS).  
-SQL Query: A query is an inquiry into the database using the SELECT statement.  
-SSH Key: SSH keys serve as a means of identifying yourself to an SSH server using public-key
+**SQL Query:** A query is an inquiry into the database using the SELECT statement.  
+**SSH Key:** SSH keys serve as a means of identifying yourself to an SSH server using public-key
 cryptography and challenge-response authentication.  
-Secure Shell (SSH): SSH, also known as Secure Socket Shell, is a network protocol that provides
+**Secure Shell (SSH):** SSH, also known as Secure Socket Shell, is a network protocol that provides
 administrators with a secure way to access a remote computer.  
 Standard User: User with restricted permissions.  
 **Sub Network:** A part of a larger network such as the Internet.  
