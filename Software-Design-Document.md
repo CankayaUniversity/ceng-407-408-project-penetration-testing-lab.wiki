@@ -55,18 +55,18 @@ The way we have chosen to create this training is environment is by arranging a 
 In addition, creating a realistic network within the containers mimicking real world networks and amalgamating these pre-configured vulnerable-on-purpose computers with a storyline builds up more motivation for people to learn cyber security and increase training efficiency. Lastly, deliberately chosen vulnerabilities will be from all possible subdomains to show beginners what cyber security is like.
 
 
-1.3 Overview
+#### 1.3 Overview
 
 Following part of the document includes system overview and system architecture in order. There is no data design section in the document because there is not any data structure or database implemented in the system.
 
-2. SYSTEM OVERVIEW
-2.1 System Design
+### 2. SYSTEM OVERVIEW
+#### 2.1 System Design
 
 This system is not a single software, it is a set of configured and networked operating systems and there are not any uncertainties expected. Thus, we will follow a waterfall lifecycle model for this project. First, we will configure each machine alone then containerize them and do the necessary network connection configurations between them. For each machine, configuration will be complete in two weeks and after all machines configured, network configuration will be complete in the following two weeks. Last, testing will take two weeks according to the plan.
 
  
-3. SYSTEM ARCHITECTURE
-3.1 Architectural Design
+### 3. SYSTEM ARCHITECTURE
+#### 3.1 Architectural Design
 The lab will consist of two sub networks that are connected to each other through only one machine in the lab. In order to do that, the user will have to pivot through that machine to access the other sub net.
 
  
@@ -77,9 +77,9 @@ The lab will consist of two sub networks that are connected to each other throug
 Figure 1: User connection and system network architecture visualization.
 
 
-3.1.1 Configuration of vulnerabilities and exploit path of P1
+#### 3.1.1 Configuration of vulnerabilities and exploit path of P1
 
-Brief Description
+**Brief Description**
 Admin must configure a web site to be hosted on this computer with a SQLi vulnerability and create a buffer overflow vulnerable code. User must find and exploit this vulnerability to gain access to host of this website and then find the buffer overflow vulnerability and exploit it to access root privilege shell. After user has root privileges then he can find necessary information related to the storyline and gather IP number of the next computer in the network.
 ![](https://image.prntscr.com/image/3_FVPo6xQMemmFPJM5Knww.png)
 Vulnerability and Configuration
@@ -89,7 +89,7 @@ Vulnerability and Configuration
 4.	Intentionally, user inputs coming from the query done in Login.php will not be sanitized and used directly in the query that is used in back-end to enable SQLi login bypass vulnerability.
 5.	A new rule added to IP tables to serve SSHDaemon on IPv6.
 6.	A buffer-overflow vulnerable C code shall be written and compiled. After compilation created executable file, suid and x bits are set to this file. The file then is placed between suid binaries in the system. Last, C source code of that executable is deleted.
-Exploitation Path
+**Exploitation Path**
 1) User enumerates the machine to find running services.
 2) As a result of enumeration user finds hosted website.
 3) User enumerates website and reaches to login page of the website.
@@ -99,16 +99,17 @@ Exploitation Path
 7) User finds that SSH daemon is hosted on IPv6 and connects to SSH port on IPv6 with found key.
 8) After user gains initial shell, s/he does port enumeration process and finds the buffer overflow vulnerable root privileged executable binary file.
 9) User does reverse engineering on suid binary to exploit the buffer overflow vulnerability and gains access to root privileged shell. After gaining this shell then user can find necessary information in that computer to connect to next computer.
-3.1.2 Configuration of vulnerabilities and exploit path of P2
+#### 3.1.2 Configuration of vulnerabilities and exploit path of P2
 Brief Description
 User need to anonymously connect to FTP server and exploit a buffer overflow vulnerability hosted on the remote service and exploits a cronjob to gain root access. After gaining root access user gets a hint about port knocking for connecting to 3rd computer.
 ![](https://image.prntscr.com/image/IPu0B5iQTRqnFYrMxrcdxA.png)
-Figure 3: User action flow-diagrom for P2
-Vulnerability and Configuration
+**Figure 3: User action flow-diagrom for P2**
+
+**Vulnerability and Configuration**
 1.	Buffer-overflow vulnerable C code is written and hosted as a remote service on the server.
 2.	FTP server is set-up. FTP configuration file must be edited to allow anonymous login access and saved.
 3.	A cronjob is set to run a bash script in a specific directory for once in a minute.
-Exploitation Path
+**Exploitation Path**
 1.	User enumerates the server to find running services.
 2.	User finds out that FTP port is open.
 3.	User connects to FTP port and tries to login anonymously.
@@ -122,19 +123,20 @@ Exploitation Path
 11.	User modifies that file and next execution of that cronjob will spawn a new shell for the user.
 12.	To spawn that new shell, user must set up a listener on the server and necessary cronjob should be moved in. Then user catches the reverse shell that spawned with root privileges and gains root access.
 13.	User finds a note including a hint for 3rd computer.
-3.1.3 Configuration of vulnerabilities and exploit path of Piv2
-Brief Description
+
+#### 3.1.3 Configuration of vulnerabilities and exploit path of Piv2
+**Brief Description**
 Admin configures port knocking service and downloads and installs a text editor with a version which is vulnerable to shell escape attack. User must gain access to server with port knocking and after gaining an initial shell he must use shell escape method to spawn a shell and gain root access. 
 ![](https://image.prntscr.com/image/DaZGZCqLRyy9JRZQlLtKdg.png)
-Figure 4: User action flow-diagram for Piv2
+**Figure 4: User action flow-diagram for Piv2**
 
-Vulnerability and Configuration
+**Vulnerability and Configuration**
 1.	Admin downloads and configures port knocking service.
 2.	Admin configures the LAMP server must to run integrated with each other.
 3.	Files that are going to be hosted on the website are moved into web-root directory.
 4.	For allowing remote code execution, input sanitization will not be done on websites functionality back-end.
 5.	A shell escape attack vulnerable version of text editor must be installed by admin.
-Exploitation Path
+**Exploitation Path**
 1.	User enumerates the computer and finds the services running services on it.
 2.	User need to use the hint given on previous machine to implement port knocking.
 3.	After necessary port knocking process is done, user enumerates server again and finds a hosted website on the server.
@@ -145,17 +147,17 @@ Exploitation Path
 8.	The command user can run provides editing a specific file with a text editor.
 9.	After running that command and opening the text editor, user tries to spawn a shell with shell escape method.
 10.	User gains root access after these processes.
-3.1.4 Configuration of vulnerabilities and exploit path of Piv1
-Brief Description
+#### 3.1.4 Configuration of vulnerabilities and exploit path of Piv1
+**Brief Description**
 Admin intentionally misconfigures the NFS Share and user uses this misconfiguration to access the server. Then user finds a bash script with root privilege and gains root access with it.
 ![](https://image.prntscr.com/image/h1mK6zHZRHCY5ZGMFxv8Vw.png)
 Figure 5: User action flow-diagram for Piv1
-Vulnerability and Configuration
+**Vulnerability and Configuration**
 1.	Admin setups SSH Service.
 2.	Admin installs and configures RPC-Bind Port Mapper service.
 3.	Admin prepares NFS Shares and does necessary configurations on them.
 4.	Admin creates a simple bash script.  
-Exploitation Path
+**Exploitation Path**
 1.	User enumerates the computer and finds running services.
 2.	After enumeration user finds out that a RPC-Bind (Port Mapper) service is being served.
 3.	User enumerates the service and observes publicly available NFS-Shares.
@@ -167,12 +169,13 @@ Exploitation Path
 9.	After user observes that script, s/he examines that it is a single line simple bash command.
 10.	User creates a file with exact same name of that used bash command and writes shell spawning bash command to that file and saves.
 11.	User makes that file executable and directory of that file is added to PATH variable. In this way, when this root owned script executed, instead of that bash command user created executable file will run with root permissions and user will gain a shell with root permissions.
-4. HUMAN INTERFACE DESIGN
-4.1 Overview of User Interface
+### 4. HUMAN INTERFACE DESIGN
+#### 4.1 Overview of User Interface
 All inputs and outputs will be in text format so User will only use Command Line Interface. 
 ![Figure 6: Possible screenshot for exploit discovery](https://www.offensive-security.com/wp-content/uploads/2016/03/using-exploits.png)
-Figure 6: Possible screenshot for exploit discovery 
-Appendix A: Glossary
+**Figure 6: Possible screenshot for exploit discovery **
+
+### Appendix A: Glossary
 Admin: A person responsible for running technically advanced information systems. Short for Administrator.
 Bash: Bash is a Unix Shell and command language written by Brian Fox for the GNU Project as a free software replacement for the Bourne shell.
 Buffer-overflow: Buffer-overflow is an anomaly where a program, while writing data to a buffer, overruns the buffer’s boundary and overwrites adjacent memory locations.
