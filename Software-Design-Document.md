@@ -168,7 +168,7 @@ Exploitation Path
 4. HUMAN INTERFACE DESIGN
 4.1 Overview of User Interface
 All inputs and outputs will be in text format so User will only use Command Line Interface. 
-
+![Figure 6: Possible screenshot for exploit discovery](https://www.offensive-security.com/wp-content/uploads/2016/03/using-exploits.png)
 Figure 6: Possible screenshot for exploit discovery 
 Appendix A: Glossary
 Admin: A person responsible for running technically advanced information systems. Short for Administrator.
