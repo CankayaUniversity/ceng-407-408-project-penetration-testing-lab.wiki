@@ -12,21 +12,21 @@ Utku TORAMAN – 201411061
 01/01/2018
 
 ### Table of Contents
-1. INTRODUCTION	3
-1.1 Purpose	3
-1.2 Scope	3
-1.3 Overview	3
-2. SYSTEM OVERVIEW	3
-2.1 System Design	3
-3. SYSTEM ARCHITECTURE	4
-3.1 Architectural Design	4
-3.1.1 Configuration of vulnerabilities and exploit path of P1	4
-3.1.2 Configuration of vulnerabilities and exploit path of P2	6
-3.1.3 Configuration of vulnerabilities and exploit path of Piv2	7
-3.1.4 Configuration of vulnerabilities and exploit path of Piv1	8
-4. HUMAN INTERFACE DESIGN	9
-4.1 Overview of User Interface	9
-Appendix A: Glossary	10
+1. INTRODUCTION
+1.1 Purpose
+1.2 Scope
+1.3 Overview
+2. SYSTEM OVERVIEW
+2.1 System Design
+3. SYSTEM ARCHITECTURE
+3.1 Architectural Design
+3.1.1 Configuration of vulnerabilities and exploit path of P1
+3.1.2 Configuration of vulnerabilities and exploit path of P2
+3.1.3 Configuration of vulnerabilities and exploit path of Piv2
+3.1.4 Configuration of vulnerabilities and exploit path of Piv1
+4. HUMAN INTERFACE DESIGN
+4.1 Overview of User Interface
+Appendix A: Glossary
 
 
 List of Figures
