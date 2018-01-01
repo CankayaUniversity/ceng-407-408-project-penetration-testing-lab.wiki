@@ -73,7 +73,7 @@ The lab will consist of two sub networks that are connected to each other throug
 
 (Public Network: It will be dual homed and Network Address Translated to the interface that reaches out to the internet.)
 (Pivot Network: Private network that can only be accessed through public network.)
-
+![](https://image.prntscr.com/image/AWFSvUETTUyEg41cFtjyGg.png)
 Figure 1: User connection and system network architecture visualization.
 
 
@@ -81,7 +81,7 @@ Figure 1: User connection and system network architecture visualization.
 
 Brief Description
 Admin must configure a web site to be hosted on this computer with a SQLi vulnerability and create a buffer overflow vulnerable code. User must find and exploit this vulnerability to gain access to host of this website and then find the buffer overflow vulnerability and exploit it to access root privilege shell. After user has root privileges then he can find necessary information related to the storyline and gather IP number of the next computer in the network.
-
+![](https://image.prntscr.com/image/3_FVPo6xQMemmFPJM5Knww.png)
 Vulnerability and Configuration
 1.	To host the website mysql, php and apache2 services must be downloaded and installed to the hosted Linux (Ubuntu) container.
 2.	Linux Apache MySql PHP (LAMP) must be configured to run integrated with each other.
@@ -90,19 +90,19 @@ Vulnerability and Configuration
 5.	A new rule added to IP tables to serve SSHDaemon on IPv6.
 6.	A buffer-overflow vulnerable C code shall be written and compiled. After compilation created executable file, suid and x bits are set to this file. The file then is placed between suid binaries in the system. Last, C source code of that executable is deleted.
 Exploitation Path
-1.	User enumerates the machine to find running services.
-2.	As a result of enumeration user finds hosted website.
-3.	User enumerates website and reaches to login page of the website.
-4.	User injects SQL queries with username and password strings to check if there is any SQLi vulnerability.
-5.	Then user gains unauthorized access by SQLi login bypass.
-6.	User finds SSH private key in the website.
-7.	User finds that SSH daemon is hosted on IPv6 and connects to SSH port on IPv6 with found key.
-8.	After user gains initial shell, s/he does port enumeration process and finds the buffer overflow vulnerable root privileged executable binary file.
-9.	User does reverse engineering on suid binary to exploit the buffer overflow vulnerability and gains access to root privileged shell. After gaining this shell then user can find necessary information in that computer to connect to next computer.
+1) User enumerates the machine to find running services.
+2) As a result of enumeration user finds hosted website.
+3) User enumerates website and reaches to login page of the website.
+4) User injects SQL queries with username and password strings to check if there is any SQLi vulnerability.
+5) Then user gains unauthorized access by SQLi login bypass.
+6) User finds SSH private key in the website.
+7) User finds that SSH daemon is hosted on IPv6 and connects to SSH port on IPv6 with found key.
+8) After user gains initial shell, s/he does port enumeration process and finds the buffer overflow vulnerable root privileged executable binary file.
+9) User does reverse engineering on suid binary to exploit the buffer overflow vulnerability and gains access to root privileged shell. After gaining this shell then user can find necessary information in that computer to connect to next computer.
 3.1.2 Configuration of vulnerabilities and exploit path of P2
 Brief Description
 User need to anonymously connect to FTP server and exploit a buffer overflow vulnerability hosted on the remote service and exploits a cronjob to gain root access. After gaining root access user gets a hint about port knocking for connecting to 3rd computer.
-1 
+![](https://image.prntscr.com/image/IPu0B5iQTRqnFYrMxrcdxA.png)
 Figure 3: User action flow-diagrom for P2
 Vulnerability and Configuration
 1.	Buffer-overflow vulnerable C code is written and hosted as a remote service on the server.
@@ -125,6 +125,7 @@ Exploitation Path
 3.1.3 Configuration of vulnerabilities and exploit path of Piv2
 Brief Description
 Admin configures port knocking service and downloads and installs a text editor with a version which is vulnerable to shell escape attack. User must gain access to server with port knocking and after gaining an initial shell he must use shell escape method to spawn a shell and gain root access. 
+![](https://image.prntscr.com/image/DaZGZCqLRyy9JRZQlLtKdg.png)
 Figure 4: User action flow-diagram for Piv2
 
 Vulnerability and Configuration
@@ -147,6 +148,7 @@ Exploitation Path
 3.1.4 Configuration of vulnerabilities and exploit path of Piv1
 Brief Description
 Admin intentionally misconfigures the NFS Share and user uses this misconfiguration to access the server. Then user finds a bash script with root privilege and gains root access with it.
+![](https://image.prntscr.com/image/h1mK6zHZRHCY5ZGMFxv8Vw.png)
 Figure 5: User action flow-diagram for Piv1
 Vulnerability and Configuration
 1.	Admin setups SSH Service.
