@@ -151,7 +151,8 @@ Admin configures port knocking service and downloads and installs a text editor 
 **Brief Description**
 Admin intentionally misconfigures the NFS Share and user uses this misconfiguration to access the server. Then user finds a bash script with root privilege and gains root access with it.
 ![](https://image.prntscr.com/image/h1mK6zHZRHCY5ZGMFxv8Vw.png)
-Figure 5: User action flow-diagram for Piv1
+**Figure 5: User action flow-diagram for Piv1**
+
 **Vulnerability and Configuration**
 1.	Admin setups SSH Service.
 2.	Admin installs and configures RPC-Bind Port Mapper service.
@@ -173,7 +174,7 @@ Figure 5: User action flow-diagram for Piv1
 #### 4.1 Overview of User Interface
 All inputs and outputs will be in text format so User will only use Command Line Interface. 
 ![Figure 6: Possible screenshot for exploit discovery](https://www.offensive-security.com/wp-content/uploads/2016/03/using-exploits.png)
-**Figure 6: Possible screenshot for exploit discovery **
+**Figure 6: Possible screenshot for exploit discovery**
 
 ### Appendix A: Glossary
 Admin: A person responsible for running technically advanced information systems. Short for Administrator.
