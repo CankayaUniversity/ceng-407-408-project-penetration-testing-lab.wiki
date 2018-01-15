@@ -73,7 +73,7 @@ The lab will consist of two sub networks that are connected to each other throug
 
 (Public Network: It will be dual homed and Network Address Translated to the interface that reaches out to the internet.)
 (Pivot Network: Private network that can only be accessed through public network.)
-![](https://image.prntscr.com/image/AWFSvUETTUyEg41cFtjyGg.png)
+![](https://i.hizliresim.com/EPz1nn.png)
 Figure 1: User connection and system network architecture visualization.
 
 
