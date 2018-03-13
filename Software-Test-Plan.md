@@ -47,143 +47,46 @@ Command line interface is enough to operate on server thus graphical user interf
 ## 5.1 Network Stability, Daemon and Webservice Stability Test Cases
 
 ### 5.1.1 General Network Stability Test Cases
-
-Test C. ID
-Requirements
-Priority
-Scenario Description
-NS_01
-3.1
-High 
-Container on the server could be accessible trough VPN connection.
-NS_02
-3.1
-High
-Only Machine1 can be accessible. 
-NS_03
-3.1
-High
-Lab will consist of two subnetworks connected between  Machine2 and Machine 3.
-NS_04
-3.1
-High
-Machine3 can onlye be accessible from Machine2.
+| Test C. ID | Requirements | Priority | Scenario Description |
+|---|---|---|---|
+| NS_01 | 3.1 | High | Container on the server could be accessible trough VPN connection. |
+| NS_02 | 3.1 | High | Only Machine1 can be publicly accessible. |
+| NS_03 | 3.1 | High | Lab will consist of two subnetworks connected between  Machine2 and Machine 3. |
+| NS_04 | 3.1 | High | Machine3 can only be accessible from Machine2. |
 
 ### 5.1.2 Machine1 Configuration Test Cases
-
-Test C. ID
-Requirements
-Priority
-Scenario Description
-M1_01
-3.1.1
-High 
-Apache, MySQL and PHP services must be installed and running on the container.
-M1_02
-3.1.1
-High
-Hosted Web-site must be under path: /var/www/html
-M1_03
-3.1.1
-High
-There will be no input sanitizers on login page.
-M1_04
-3.1.1
-High
-Back-end must be configured to be vulnerable for SQLi
-M1_05
-3.1.1
-High
-SSH daemon must be served on Ipv6
-M1_06
-3.1.1
-High
-Buffer-overflow vulnerable C code must be compiled and source must be deleted.
-M1_07
-3.1.1
-Medium
-Information about Machine2 can be accessible after gainin root privileged shell.
-
+| Test C. ID | Requirements | Priority | Scenario Description |
+|---|---|---|---|
+| M1_01 | 3.1.1 | High | Apache, MySQL and PHP services must be installed and running on the container. |
+| M1_02 | 3.1.1 | High | Hosted Web-site must be under path: /var/www/html |
+| M1_03 | 3.1.1 | High | There will be no input sanitizers on login page. |
+| M1_04 | 3.1.1 | High | Back-end must be configured to be vulnerable for SQLi |
+| M1_05 | 3.1.1 | High | SSH daemon must be served on Ipv6 |
+| M1_06 | 3.1.1 | High | Buffer-overflow vulnerable C code must be compiled and source must be deleted. |
+| M1_07 | 3.1.1 | Medium | Information about Machine2 can be accessible after gaining root privileged shell. |
 
 ### 5.1.3 Machine2 Configuration Test Cases
-
-Test C. ID
-Requirements
-Priority
-Scenario Description
-M2_01
-3.1.2
-High 
-Container must be hosting a FTP service remotely.
-M2_02
-3.1.2
-High
-FTP configuration must allow anonymous login access.
-M2_03
-3.1.2
-High
-Vulnerable bash script running cronjob must be set to run once in a minute.
-M2_04
-3.1.2
-Medium
-Information about Machine3 can be accessible after gainin root privileged shell.
+| Test C. ID | Requirements | Priority | Scenario Description |
+|---|---|---|---|
+| M2_01 | 3.1.2 | High | Container must be hosting a FTP service remotely. |
+| M2_01 | 3.1.2 | High | FTP configuration must allow anonymous login access. |
+| M2_01 | 3.1.2 | High | Vulnerable bash script running cronjob must be set to run once in a minute. |
+| M2_01 | 3.1.2 | Medium | Information about Machine3 can be accessible after gainin root privileged shell. |
 
 ### 5.1.4 Machine3 Configuration Test Cases
-
-Test C. ID
-Requirements
-Priority
-Scenario Description
-M3_01
-3.1.3
-High 
-Port knocking service must be running.
-M3_02
-3.1.3
-High
-LAMP server must be running
-M3_03
-3.1.3
-High
-Files are being hosted from web-root directory.
-M3_04
-3.1.3
-High
-Remote code execution must be allowed by removing input sanitization from website back-end.
-M3_05
-3.1.3
-High
-Existing text editor version must be vulnerable to shell escape attack.
-M3_06
-3.1.3
-Medium
-Information about Machine4 can be accessible after gainin root privileged shell.
+| Test C. ID | Requirements | Priority | Scenario Description |
+|---|---|---|---|
+| M3_01 | 3.1.3 | High | Port knocking service must be running. |
+| M3_01 | 3.1.3 | High | LAMP server must be running |
+| M3_01 | 3.1.3 | High | Files are being hosted from web-root directory. |
+| M3_01 | 3.1.3 | High | Remote code execution must be allowed by removing input sanitization from website back-end. |
+| M3_01 | 3.1.3 | High | Existing text editor version must be vulnerable to shell escape attack. |
+| M3_01 | 3.1.3 | Medium | Information about Machine4 can be accessible after gainin root privileged shell. |
 
 ### 5.1.5 Machine4 Configuration Test Cases
-
-Test C. ID
-Requirements
-Priority
-Scenario Description
-M4_01
-3.1.4
-High 
-SSH service must be running.
-M4_02
-3.1.4
-High
-RPC-Bind Port Mapper service mast be running.
-M4_03
-3.1.4
-High
-NFS Share can be examined in User computer.
-M4_04
-3.1.4
-High
-Simple Bash script file must be created.
-
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+| Test C. ID | Requirements | Priority | Scenario Description |
+|---|---|---|---|
+| M4_01 | 3.1.4 | High | SSH service must be running. |
+| M4_01 | 3.1.4 | High | RPC-Bind Port Mapper service mast be running. |
+| M4_01 | 3.1.4 | High | NFS Share can be examined in User computer. |
+| M4_01 | 3.1.4 | High | Simple Bash script file must be created. |
