@@ -1,3 +1,5 @@
+
+***
 # 1. INTRODUCTION
 ## 1.1 Version Control
 
@@ -179,3 +181,9 @@ M4_04
 3.1.4
 High
 Simple Bash script file must be created.
+
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
