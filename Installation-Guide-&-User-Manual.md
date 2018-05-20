@@ -1,0 +1,3 @@
+# Installation Guide & User Manual
+
+This training environment runs on an Ubuntu Server which is open for VPN connection. First, user needs to have a VPN client to establish a connection. We prefer OpenVPN which is a free software and available for multiple platforms (https://openvpn.net/). After installing OpenVPN, user must get the client config file from our website. [(link to config file)](https://pentestingcontainer.wordpress.com/)
