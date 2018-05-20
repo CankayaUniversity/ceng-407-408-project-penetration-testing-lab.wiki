@@ -15,4 +15,4 @@ Now user should be connected to the first container of the training environment 
 
 Important Note: This training environment is not for begginers. In order to advance you need to have a basic knowledge of attacks and exploits. 
 
-Since this environment runs on an Ubuntu server without a Graphical User Interface there is only Command Line Interface to navigate so knowing basic Linux commands is crucial. You need to find and open a hidden file to finish this training. You will have hints as you proceed.
+Since this environment runs on an Ubuntu server without a Graphical User Interface there is only Command Line Interface to navigate so knowing basic Linux commands is crucial. You need to find the hidden file to finish this training. You will find hints as you proceed.
