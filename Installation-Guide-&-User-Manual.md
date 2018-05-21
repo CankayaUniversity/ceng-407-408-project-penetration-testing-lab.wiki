@@ -13,6 +13,6 @@ Now user should be connected to the first container of the training environment 
 
 # User Manual
 
-Important Note: This training environment is not for begginers. In order to advance you need to have a basic knowledge of attacks and exploits. 
+**Important Note:** This training environment is not for begginers. In order to advance you need to have a basic knowledge of attacks and exploits. You can improve your skills from other environments like [OverTheWire War Games](http://overthewire.org/wargames/bandit/)
 
 Since this environment runs on an Ubuntu server without a Graphical User Interface there is only Command Line Interface to navigate so knowing basic Linux commands is crucial. You need to find the hidden file to finish this training. You will find hints as you proceed.
