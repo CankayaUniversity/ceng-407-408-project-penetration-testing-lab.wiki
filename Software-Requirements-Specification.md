@@ -20,9 +20,8 @@ Utku TORAMAN – 201411061
 2. Overall Description  
 2.1 Product Perspective  
 2.2 User Classes and Characteristics  
-2.3 Operating Environment  
-2.4 Design and Implementation Constraints  
-2.5 User Documentation  
+2.3 Operating Environment    
+2.4 User Documentation  
 2.6 Assumptions and Dependencies  
 3. External Interface Requirements  
 3.1 User Interface Requirements  
@@ -33,10 +32,8 @@ Utku TORAMAN – 201411061
 4.2 Configuration of vulnerabilities and exploit path of Computer-2  
 4.3 Configuration of vulnerabilities and exploit path of Computer-3  
 4.4 Configuration of vulnerabilities and exploit path of Computer-4  
-5. Other Nonfunctional Requirements    
-5.1 Performance Requirement  
-6. Appendix A: Glossary   
-7. Appendix B: To Be Determined List
+5. Appendix A: Glossary   
+6. Appendix B: To Be Determined List
 
     
 ### 1. Introduction
@@ -53,9 +50,9 @@ In the system features part, vulnerabilities and exploitation paths of four conn
 #### 1.3 Product Scope
 
 Cyber security is a domain that is constantly being renewed and has many subdomains like cryptography, forensics, reverse engineering, mobile and networking. In order to be an expert in cyber security, all latest topics need to be followed and all of its subdomains must be fully known. Therefore, it is crucial to start learning early. Vulnerabilities are very diverse and they are spread very wide. Some of them depend on the operating system, some of them depend on older versions of some software, so it is difficult to create a training simulation environment in a single platform for penetration testing students.  
-One way to create such a training environment is to set-up pre-configured real servers, but this is expensive. Another way is to use virtual machines, and an alternative to virtual machines are Docker Containers. The goal of this project is to create this training environment using Docker containers in order to:  
+One way to create such a training environment is to set-up pre-configured real servers, but this is expensive. Another way is to use virtual machines, and an alternative to virtual machines are LX Containers. The goal of this project is to create this training environment using LX containers in order to:  
 * make it easier for developers to configure computers  
-* make it easier for users via the hardware and operating system independence of Docker  
+* make it easier for users via the hardware and operating system independence of LXC
 * make it cheaper than real servers  
 
 In addition, creating a realistic network within the containers mimicking real world networks and amalgamating these pre-configured vulnerable-on-purpose computers with a storyline builds up more motivation for people to learn cyber security and increase training efficiency. Lastly, deliberately chosen vulnerabilities will be from all possible subdomains to show beginners what cyber security is like.
@@ -64,35 +61,31 @@ In addition, creating a realistic network within the containers mimicking real w
 
 #### 2.1 Product Perspective
 
-Currently, penetration testing labs already exist. The innovation in this project is using Docker containers instead of real servers or virtual machines. This project will consist of pre-configured Docker containers to simulate a network with two computers with different vulnerabilities. Firstly, machines with vulnerabilities will be configured, then they will be committed and pushed to Docker hub. Later, users need to install Docker on their machine to download our story driven virtual penetration testing laboratory and start their training from the first computer in that network. Every computer has its own scenario to gather information about the vulnerability to proceed and connect to the next computer in the network.
+Currently, penetration testing labs already exist. The innovation in this project is using LXC containers instead of real servers or virtual machines. This project will consist of pre-configured LXC containers to simulate a network with two computers with different vulnerabilities. Firstly, containers with vulnerabilities will be configured. Later, users need to connect our container hosting server through VPN. Every container has its own scenario to gather information about the vulnerability to proceed and connect to the next container in the network.
 
 #### 2.2 User Classes and Characteristics
 
-There are two user classes in this project, being standard user and admin. Anyone who has installed Docker can download our container and use this training environment, however this project is especially aimed at people who want to train in cyber security. Thus, in order to proceed in their training, the users of our lab need to be experienced in exploits and must have a base networking knowledge at the very least. Also, the admins have to know the entire topic for every machine in order to configure them. Since, users will be working on pre-configured machines there will be no interaction between the admins and standard users.
+There are two user classes in this project, being standard user and admin. Anyone who has installed VPN can access to our container and use this training environment, however this project is especially aimed at people who want to train in cyber security. Thus, in order to proceed in their training, the users of our lab need to be experienced in exploits and must have a base networking knowledge at the very least. Also, the admins have to know the entire topic for every machine in order to configure them. Since, users will be working on pre-configured machines there will be no interaction between the admins and standard users.
 	
 #### 2.3 Operating Environment
 
-Since the lab to be created is a Docker container, it is operating system and hardware independent.
+Since the lab to be created is a LXC container runing on a server, it is operating system and hardware independent.
 
-#### 2.4 Design and Implementation Constraints
 
-Docker provides a free Community Edition but in order to host a container online from Docker cloud, a 5$ payment is 
-necessary.
 
-#### 2.5 User Documentation
+#### 2.4 User Documentation
 
-This is a link to a tutorial for Docker installation: https://docs.docker.com/engine/installation/  
-And for other Docker documents: https://docs.docker.com/
+There is a link for OpenVPN client: 
 
 #### 2.6 Assumptions and Dependencies
 
-The only dependency is Docker.
+The only dependency is a VPN connection establishment.
  
 ### 3. External Interface Requirements
 
 #### 3.1 User Interface Requirements
 
-The users can install Docker on Linux, Windows or MacOS and the main user interface will be the command line interface (CLI) of their operating system. There is no graphical user interface.
+The users can install OpenVPN on Linux, Windows or MacOS and the main user interface will be the command line interface (CLI) of their operating system. There is no graphical user interface.
 
 #### 3.2 Hardware Interfaces
 
@@ -100,7 +93,7 @@ To use a CLI, a monitor and a keyboard is required. Also, 2.5GBs of memory and a
 
 #### 3.3 Software Interfaces
 
-Docker Community Edition has to be installed in order to download and use our container.
+A VPN Client has to be installed in order to access and use our container.
 
 ### 4. System Features
 
@@ -214,11 +207,6 @@ Admin intentionally misconfigures the NFS Share and user uses this misconfigurat
 10. User creates a file with exact same name of that used bash command and writes shell spawning bash command to that file and saves.
 11. User makes that file executable and directory of that file is added to PATH variable. In this way, when this root owned script executed, instead of that bash command user created executable file will run with root permissions and user will gain a shell with root permissions.
 
-### 5. Other Nonfunctional Requirements
-
-#### 5.1 Performance Requirements
-
-Since running Docker container use the resources of a PC like a virtual machine, before converting the configured machines into containers, lightweight operating systems and applications must be used.
  
 ### Appendix A: Glossary
 
@@ -240,13 +228,6 @@ protect networks, computers, programs and data from attack, damage or unauthoriz
 computing context, security includes both cyber security and physical security.  
 **Daemon:** In multitasking computer operating systems, a daemon is a computer program that runs
 as a background process, rather than being under the direct control of an interactive user.  
-**Docker Container:** A standardized unit of software. Package software into standardized units for
-development, shipment and deployment.  
-**Docker Hub:** Docker Hub is a cloud-based registry service which allows you to link to code
-repositories, build your images and test them, stores manually pushed images, and links to Docker
-Cloud so you can deploy images to your hosts.  
-**Docker:** Docker is the company driving the container movement and the only container platform
-provider to address every application across the hybrid cloud.  
 **Enumeration:** Is a complete, ordered listing of all the items in a collection.  
 **Exploit:** A software tool designed to take advantage of a flaw in a computer system, typically for
 malicious purposes such as installing malware.  
